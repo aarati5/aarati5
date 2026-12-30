@@ -55,9 +55,9 @@ Someday I will return to this codebase, look at the spaghetti I've written, and 
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aarati5&theme=tokyonight" width="98%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aarati5&theme=tokyonight" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aarati5&theme=tokyonight&utcOffset=5.5" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aarati5&theme=tokyonight" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aarati5&theme=tokyonight" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aarati5&theme=github_dark" width="98%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aarati5&theme=github_dark" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aarati5&theme=github_dark&utcOffset=5.5" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aarati5&theme=github_dark" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aarati5&theme=github_dark" width="48%" />
 </p>
