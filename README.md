@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:4b5563&height=200&section=header&text=Aarati&fontColor=ffffff&fontSize=60&desc=Generative%20AI%20with%20Python&descAlignY=60" width="100%" alt="banner" />
+  <img src="banner%20of%20hands.jpg" width="100%" alt="banner" />
 </p>
 
 <h2 align="center">🚀 About Me</h2>
@@ -8,17 +8,14 @@
 <tr>
 <td width="60%">
 
-<!-- Apna text yahan likho -->
-**Aarati** here, a Computer Science graduate from **DBATU (2026)** specializing in **Generative AI with Python**.
+### Aarati | Python & Generative AI Developer
 
-I work with **RAG**, **LLM fine-tuning (QLoRA)** and **MCP**.
-
-My goal: build reliable AI applications and keep learning.
+Computer Science Engineer focused on building LLM-powered applications with Python. My work spans Retrieval-Augmented Generation (RAG) for context-aware responses, QLoRA-based LLM fine-tuning, and tool integration using the Model Context Protocol (MCP).
 
 </td>
 <td width="40%" align="center">
   <!-- about.png ko repo mein upload karo -->
-  <img src="about.png" width="100%" alt="illustration" />
+  <img src="brain%20img.jpg" width="100%" alt="illustration" />
 </td>
 </tr>
 </table>
@@ -30,6 +27,12 @@ My goal: build reliable AI applications and keep learning.
   <a href="https://github.com/aarati5"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:aaratitd2003@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
+
+<p align="center"><em>
+"Code is never finished. It only becomes slightly less terrible over time.<br/>
+Every commit I make is essentially just a small, desperate apology to my future self.<br/>
+Someday I will return to this codebase, look at the spaghetti I've written, and wonder who let me anywhere near a keyboard."
+</em></p>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
@@ -55,10 +58,4 @@ My goal: build reliable AI applications and keep learning.
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aarati5&theme=tokyonight&utcOffset=5.5" width="48%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aarati5&theme=tokyonight" width="48%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aarati5&theme=tokyonight" width="48%" />
-</p>
-
-<h2 align="center">🏆 GitHub Trophies</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aarati5&theme=tokyonight&no-frame=true&column=4&margin-w=10&margin-h=10" alt="trophies" />
 </p>
