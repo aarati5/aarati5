@@ -45,6 +45,8 @@ Someday I will return to this codebase, look at the spaghetti I've written, and 
   <img src="https://img.shields.io/badge/Hugging_Face-B8860B?style=for-the-badge" alt="Hugging_Face" />
   <img src="https://img.shields.io/badge/QLoRA-7C3AED?style=for-the-badge" alt="QLoRA" />
   <img src="https://img.shields.io/badge/RAG-0E7C3A?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Transformers-B8860B?style=for-the-badge" alt="Transformers" />
+  <img src="https://img.shields.io/badge/PEFT-7C3AED?style=for-the-badge" alt="PEFT" />
   <img src="https://img.shields.io/badge/ChromaDB-5A45D6?style=for-the-badge" alt="ChromaDB" />
   <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" alt="MCP" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge" alt="Streamlit" />
